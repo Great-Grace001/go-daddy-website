@@ -1,0 +1,46 @@
+*{
+    margin:0px ;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #111;
+    color: white;
+}
+.navbar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 14px;
+
+}
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.domain-bar{
+    display: flex;
+    align-items: center;
+    padding: 15px;
+}
+
+.left-group{
+  display: flex;
+  align-items: center;
+  gap: 0;  
+}
+
+.promo-box{
+    margin-left: auto;
+    border: 1px solid;
+    color: grey;
+    padding: 8px;
+    font-size: 14px;
+}
